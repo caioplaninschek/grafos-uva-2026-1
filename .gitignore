@@ -1,0 +1,19 @@
+# Build artifacts — Python
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Build artifacts — Java
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prog01"
+version = "1.0.0"
+description = "PROG01 — Lista Simplesmente Encadeada (Grafos Aplicados à Computação, UVA)"
+authors = [{ name = "Caio Parada Oliveira Planinschek" }]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["rich>=13.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyinstaller>=6.3"]
+
+[project.scripts]
+prog01 = "prog01.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
