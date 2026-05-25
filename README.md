@@ -1,9 +1,9 @@
-# Grafos Aplicados à Computação — PROG01 a PROG04
+# Grafos Aplicados à Computação — PROG01 a PROG05
 
 **Disciplina:** Grafos Aplicados à Computação — UVA, 2026.1  
 **Aluno:** Caio Parada Oliveira Planinschek — RA 1240205596
 
-Quatro exercícios de estruturas de dados encadeadas, reescritos com arquitetura limpa e
+Cinco exercícios de estruturas de dados encadeadas e árvores, reescritos com arquitetura limpa e
 entregáveis standalone para o professor (clica e roda, sem instalar nada).
 
 ---
@@ -16,6 +16,7 @@ entregáveis standalone para o professor (clica e roda, sem instalar nada).
 | PROG02   | Lista Duplamente Encadeada           | Java      | Entidade `Produto`          |
 | PROG03   | Lista Circular Simplesmente Encadeada| Python    | Valores numéricos           |
 | PROG04   | Lista Circular Duplamente Encadeada  | Java      | `Produto` + relatório       |
+| PROG05   | Árvore Binária de Busca              | Python    | Valores numéricos           |
 
 ---
 
@@ -36,9 +37,9 @@ Não há camada `infrastructure` pois todos os programas são 100% em memória.
 
 ## Como rodar o executável standalone (o que o professor recebe)
 
-### Python — PROG01 e PROG03
+### Python — PROG01, PROG03 e PROG05
 
-1. Baixe `dist/PROG01.exe` (ou `PROG03.exe`).
+1. Baixe `dist/PROG01.exe` (ou `PROG03.exe`, `PROG05.exe`).
 2. Dê duplo clique. Não requer Python instalado.
 
 ### Java — PROG02 e PROG04
@@ -54,14 +55,14 @@ Não há camada `infrastructure` pois todos os programas são 100% em memória.
 
 ## Como rodar em modo desenvolvimento
 
-### Python (PROG01 / PROG03)
+### Python (PROG01 / PROG03 / PROG05)
 
 ```bash
-cd PROG01          # ou PROG03
+cd PROG01          # ou PROG03 ou PROG05
 python -m venv .venv
 .venv\Scripts\activate
 pip install -e ".[dev]"
-python -m prog01   # ou prog03
+python -m prog01   # ou prog03 ou prog05
 ```
 
 Testes:
@@ -88,7 +89,7 @@ mvn test
 ## Build do executável standalone
 
 ```bash
-cd PROG01   # ou PROG02, PROG03, PROG04
+cd PROG01   # ou PROG02, PROG03, PROG04, PROG05
 build.bat
 ```
 
